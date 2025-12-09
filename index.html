@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realtime Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="username-overlay">
+    <div class="username-box">
+        <h2>Kies je gebruikersnaam</h2>
+        <input type="text" id="username-input" placeholder="Gebruikersnaam...">
+        <button id="enter-chat">Ga naar chat</button>
+    </div>
+</div>
+
+<div id="chat-container" class="hidden">
+    <div id="messages"></div>
+    <form id="chat-form">
+        <input id="message-input" autocomplete="off" placeholder="Typ een bericht..." />
+        <button>Verstuur</button>
+    </form>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
